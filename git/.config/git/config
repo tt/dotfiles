@@ -2,6 +2,7 @@
 	aa = add --all
 	ai = add --interactive
 	br = branch
+	bm = "!f() { name=$(git log -1 --format=%s | sed -E 's/^[a-zA-Z]+([(][^)]*[)])?!?:[[:space:]]*//' | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9]+/-/g; s/^-+|-+$//g'); [ -n \"$name\" ] && git branch -m \"$name\"; }; f"
 	ca = commit --amend
 	ci = commit
 	co = checkout
@@ -19,6 +20,7 @@
 [diff]
 	colorMoved = dimmed-zebra
 	colorMovedWS = allow-indentation-change
+	noPrefix = true
 [fetch]
 	prune = true
 [gpg]

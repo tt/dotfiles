@@ -11,12 +11,16 @@ let g:lightline = {
       \ }
 
 if executable('fzf')
+  set rtp+=/opt/homebrew/opt/fzf
   set rtp+=/usr/local/opt/fzf
   "system('uname')
 else
   packadd fzf
 end
 
+" https://vi.stackexchange.com/questions/25086/vim-hangs-when-i-open-a-typescript-file/28721#28721?newreg=b7e9e7a35a2e4ee8806d1900d1c07455
+" https://stackoverflow.com/a/72231901
+set regexpengine=0
 syntax on
 filetype plugin indent on
 set hlsearch
@@ -38,3 +42,6 @@ nmap tk :tabprev<CR>
 nmap tl :tablast<CR>
 nmap tt :tabedit<Space>
 nmap tn :tabnew<Space>
+
+" " ~/.vim/ftplugin/typescript.vim
+" setlocal regexpengine=2

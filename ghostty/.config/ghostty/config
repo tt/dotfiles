@@ -8,7 +8,7 @@ macos-titlebar-style = native
 # being defined as regular and bold.
 
 # https://github.com/mitchellh/ghostty/wiki/Themes
-theme = catppuccin-frappe
+theme = Catppuccin Frappe
 
 # The syntax is "key = value". The whitespace around the equals doesn't matter.
 
